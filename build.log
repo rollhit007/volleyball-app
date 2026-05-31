@@ -1,0 +1,109 @@
+﻿Γû▓ Next.js 16.1.6 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+Γ£ô Compiled successfully in 6.6s
+  Running TypeScript ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/7) ...
+  Generating static pages using 11 workers (1/7) 
+node.exe : Γ¿» 
+useSearchParams() 
+should be wrapped in 
+a suspense boundary 
+at page "/setup". 
+Read more: https://nex
+tjs.org/docs/messages/
+missing-suspense-with-
+csr-bailout
+At line:1 char:1
++ & "C:\Program Files\
+nodejs/node.exe" 
+"C:\Program 
+Files\nodejs/node_mo 
+...
++ ~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo    
+          : NotSpeci  
+  fied: (Γ¿» useSea   
+ rchPa...ith-csr-b    
+ailout:String) []    
+, RemoteException
+    + FullyQualifiedE 
+   rrorId : NativeCo  
+  mmandError
+ 
+    at Q (C:\Users\sas
+ir\volleyball-app\.nex
+t\server\chunks\ssr\no
+de_modules_next_f2865b
+38._.js:2:2111)
+    at o (C:\Users\sas
+ir\volleyball-app\.nex
+t\server\chunks\ssr\no
+de_modules_next_f2865b
+38._.js:4:5284)
+    at g (C:\Users\sas
+ir\volleyball-app\.nex
+t\server\chunks\ssr\[r
+oot-of-the-server]__87
+2e19e1._.js:1:881)
+    at an (C:\Users\sa
+sir\volleyball-app\nod
+e_modules\next\dist\co
+mpiled\next-server\app
+-page-turbo.runtime.pr
+od.js:2:84360)
+    at ai (C:\Users\sa
+sir\volleyball-app\nod
+e_modules\next\dist\co
+mpiled\next-server\app
+-page-turbo.runtime.pr
+od.js:2:86179)
+    at al (C:\Users\sa
+sir\volleyball-app\nod
+e_modules\next\dist\co
+mpiled\next-server\app
+-page-turbo.runtime.pr
+od.js:2:107953)
+    at as (C:\Users\sa
+sir\volleyball-app\nod
+e_modules\next\dist\co
+mpiled\next-server\app
+-page-turbo.runtime.pr
+od.js:2:105368)
+    at aa (C:\Users\sa
+sir\volleyball-app\nod
+e_modules\next\dist\co
+mpiled\next-server\app
+-page-turbo.runtime.pr
+od.js:2:84712)
+    at ai (C:\Users\sa
+sir\volleyball-app\nod
+e_modules\next\dist\co
+mpiled\next-server\app
+-page-turbo.runtime.pr
+od.js:2:86228)
+    at ai (C:\Users\sa
+sir\volleyball-app\nod
+e_modules\next\dist\co
+mpiled\next-server\app
+-page-turbo.runtime.pr
+od.js:2:104708)
+Error occurred 
+prerendering page 
+"/setup". Read more: h
+ttps://nextjs.org/docs
+/messages/prerender-er
+ror
+Export encountered an 
+error on /setup/page: 
+/setup, exiting the 
+build.
+Γ¿» Next.js build 
+worker exited with 
+code: 1 and signal: 
+null
